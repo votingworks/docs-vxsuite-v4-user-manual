@@ -56,6 +56,10 @@ VxCentralScan can be set up through the following steps:
 
 To pack up VxCentralScan:
 
+* [ ] Power down VxCentralScan using the keyboard power button
+
+VxCentralScan has shut down properly once the screen is off and presents no content.
+
 * [ ] Place all of the components back into the case as displayed above
 * [ ] Package the batch document scanner
 * [ ] Secure the laptop case as required by sealing the eyelets highlighted below
