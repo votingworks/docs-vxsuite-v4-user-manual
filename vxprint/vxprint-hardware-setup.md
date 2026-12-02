@@ -37,9 +37,19 @@ For printer troubleshooting — toner, print quality, paper type, and other issu
 
 ## Pack Up VxPrint
 
-To pack up VxPrint:
+Pack up VxPrint when you've finished printing through the following steps:
 
-* [ ] Place all of the components back into the case as displayed above
-* [ ] Secure the case as required by sealing the eyelets
+1. **Shut down the VxPrint laptop:**
+   * [ ] Power down VxPrint using the keyboard power button
 
-\[screenshot]
+   VxPrint has shut down properly once the screen is off and presents no content.
+
+2. **Turn off the printer:**
+   * [ ] Turn off the printer by pressing the power button on the front
+   * [ ] Unplug the power cord from the printer and the outlet
+
+   <figure><img src="../.gitbook/assets/photo-printer-power-button.jpg" alt="Front of the HP LaserJet Pro M404n printer with the power button circled." width="375"><figcaption><p>Press the power button</p></figcaption></figure>
+
+3. **Pack up the case:**
+   * [ ] Place all of the components back into the case as displayed above
+   * [ ] Secure the case as required by sealing the eyelets

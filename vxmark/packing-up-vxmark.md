@@ -6,6 +6,8 @@ Pack up VxMark after the polls are closed through the following steps:
    * [ ] Insert the poll worker card
    * [ ] Select `Power Down` to turn VxMark off
 
+   VxMark has shut down properly once the screen is off and presents no content.
+
    <figure><img src="../.gitbook/assets/vxmark-pw-menu-polls-closed-final-power-down-highlighted.png" alt="VxMark poll worker menu after polls are closed with the Power Down button highlighted" width="188"><figcaption></figcaption></figure>
 
    * [ ] Unplug the VxMark power cable from the Goldenmate 1500VA/1000W uninterruptible power supply (UPS)
