@@ -47,27 +47,11 @@ There are no required steps for maintaining the software or firmware. The softwa
 
 ## Data Maintenance
 
-VxMark does not store voter selections or tabulate ballots. It stores only the election package it was configured with, its settings and printed ballot count, the polls state, the results of diagnostic tests, and the logs. These take little space, so as long as you stay within the specified [System Limits](https://app.gitbook.com/s/Z4bC0rbmogHEUUuMLAUa/system-performance-and-specifications/system-limits "mention"), VxMark shouldn't run out of disk space. System administrators and election managers can see the free disk space available on VxMark by selecting `Diagnostics` from their menu.
-
-When you unconfigure the machine, the election data is removed and the disk space is recovered.
-
-There is no need to perform data backups. The only files to retain after an election are the logs, which an election manager or system administrator saves to a USB drive. See [Retaining and Removing Files - VxMark](../vxmark/retaining-and-removing-files.md "mention") for details.
-
-## Troubleshooting
-
-To diagnose a problem, an election manager or system administrator can check the status of the printer, accessible controller, and other hardware, and test each one, from the diagnostics interface. Save a readiness report as a record of the results. For instructions, see [VxMark Diagnostics](../vxmark/diagnostics.md "mention"). For what to do about a message VxMark shows on screen, see [VxMark Error Messages](../vxmark/vxmark-error-messages.md "mention").
-
-* **Software problems:** If VxMark shows an error or stops responding, restart the machine. If the problem persists, an election manager can unconfigure VxMark and configure it again from the election package (see [Configure VxMark](../vxmark/configure-vxmark.md "mention")). If the problem still persists, save the logs and contact VotingWorks support.
-* **Printer problems:** For paper jams, print quality, and other printer issues, see [HP Printer FAQs](../miscellaneous/hp-printer-faqs.md "mention").
-* **Failed printer:** A poll worker or election official can replace a failed printer with the printer from a spare VxMark.
-* **Other failed equipment:** Replace VxMark with a backup unit or contact VotingWorks for a replacement unit, as described in [Maintenance Overview](maintenance-overview.md "mention"). To bring a backup unit into service, configure it as described in [Configure VxMark](../vxmark/configure-vxmark.md "mention") and open polls as described in [Open and Close Polls](../vxmark/open-and-close-polls.md "mention").
-* **Software upgrades:** Only VotingWorks upgrades the VxMark software. VxMark does not check the software version of the VxAdmin that saved its election package, so there is no version-matching step.
+VxMark does not store voter selections or tabulate ballots. There is no need to perform data backups.
 
 ## Maintenance Support & Spare Recommendations
 
 VotingWorks recommends having extra paper at every voting location. If the printer runs out of paper, VxMark doesn't let voting sessions start or continue until paper is reloaded.
 
 VotingWorks recommends having an extra toner cartridge easily available. VxMark warns when toner is low. Extra toner cartridges don't need to be at every voting location, but should be transportable to voting locations within a reasonable time window.
-
-Maintenance tasks can be performed by election managers or system administrators where VxMark is used or stored. Repairs that require removing panels must be performed by VotingWorks.
 
