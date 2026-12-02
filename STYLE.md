@@ -287,10 +287,33 @@ GitBook site's style guide.
   lowercase kebab-case: `photo-vxscan-power-cord.jpg`.
 - **UM-1406** A photo carries no metadata: no location, camera or date.
 
+## Level of Detail
+
+- **UM-1501** A task page walks the reader through the happy path: the
+  fewest steps that finish the task. Leave out what the reader can finish
+  the task without, even when it's true, such as how a blank field counts
+  or what value a field starts with.
+- **UM-1502** Say how to use the system, not what the interface shows.
+  Don't describe a screen's layout, counters or status messages. Where the
+  reader needs to check something on screen, make the check a step:
+  "Confirm the votes entered match the votes expected".
+- **UM-1503** Leave out what happens off the happy path (another order to
+  do things in, a mistake and how to undo it) unless the reader is likely
+  to run into it while doing the task. Error message pages cover the rest.
+- **UM-1504** After a procedure, give each note its own paragraph or hint.
+  Don't join notes that are only indirectly related.
+- **UM-1505** When the system changes, change a passage only where it has
+  become wrong. A passage that's still true stays as it is, wording
+  included, and so does a procedure whose steps still work.
+
 ## Guidance
 
 Advice and reasons, not rules to flag.
 
+- **Minimal on purpose** (UM-1501 to UM-1505). The reader is following
+  steps to get a job done, and every extra fact is one more thing to read
+  past, keep current and have a test lab examine. The TDP describes the
+  system in full; the manual only gets the reader through the task.
 - **Friendly and plain.** The reader is often a poll worker on election
   morning. "Simply" and "easy" are out because the reader may not find it
   so.
