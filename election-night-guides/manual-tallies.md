@@ -29,7 +29,7 @@ Each contest starts with the "Ballot Count" of the previous contest, so change i
 
 The side panel shows "Votes entered" and "Votes expected" with a status: "Entered votes match expected", or how many votes are too few or too many. Blank fields count as zero, and a contest whose votes don't match can still be saved. Use `Previous` to go back to an earlier contest.
 
-<figure><img src="../.gitbook/assets/vxadmin-manual-tallies-contest.review.png" alt="Edit Tallies contest screen with the Ballot Count and vote counts entered, the votes entered matching the votes expected, and Save and Next" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxadmin-manual-tallies-contest.png" alt="Edit Tallies contest screen with the Ballot Count and vote counts entered, the votes entered matching the votes expected, and Save and Next" width="375"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/vxadmin-manual-tallies-tab-filled.png" alt="VxAdmin Manual Tallies tab listing the entered tally by ballot style and voting method with its ballot count" width="375"><figcaption></figcaption></figure>
 
