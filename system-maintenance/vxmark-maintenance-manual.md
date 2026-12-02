@@ -41,3 +41,17 @@ The HP LaserJet Pro 4001dn requires genuine HP toner cartridges. Both the HP 148
 
 The printer comes with toner installed. When replacing the toner, refer to the [manufacturer's instructions](https://support.hp.com/us-en/document/ish_5455373-5578919-16).
 
+## Software Maintenance
+
+There are no required steps for maintaining the software or firmware. The software is installed by VotingWorks and cannot be modified. The underlying databases for all applications are self-maintaining, so you don't need to tune them.
+
+## Data Maintenance
+
+VxMark does not store voter selections or tabulate ballots. There is no need to perform data backups.
+
+## Maintenance Support & Spare Recommendations
+
+VotingWorks recommends having extra paper at every voting location. If the printer runs out of paper, VxMark doesn't let voting sessions start or continue until paper is reloaded.
+
+VotingWorks recommends having an extra toner cartridge easily available. VxMark warns when toner is low. Extra toner cartridges don't need to be at every voting location, but should be transportable to voting locations within a reasonable time window.
+
