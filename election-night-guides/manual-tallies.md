@@ -23,13 +23,14 @@ Repeat this step for any additional ballot styles, precincts, and voting methods
 * [ ] If a vote is for a write-in candidate, select `Add Write-In Candidate` to enter the name found on the ballot and add a tally
 * [ ] Confirm that "Votes entered" matches "Votes expected"
 * [ ] Select `Save & Next` to proceed to the next contest
+
+<figure><img src="../.gitbook/assets/vxadmin-manual-tallies-contest.png" alt="Edit Tallies contest screen with the Ballot Count and vote counts entered, the votes entered matching the votes expected, and Save and Next" width="375"><figcaption></figcaption></figure>
+
 * [ ] Repeat these steps for all contests
 * [ ] Select `Finish` after entering vote tallies for the last contest
 
 Each contest starts with the "Ballot Count" of the previous contest, so change it only for a contest whose ballot count differs.
 
+{% hint style="info" %}
 In a contest where voters can vote for more than one candidate, enter the number of seats as overvotes for each overvoted ballot.
-
-<figure><img src="../.gitbook/assets/vxadmin-manual-tallies-contest.png" alt="Edit Tallies contest screen with the Ballot Count and vote counts entered, the votes entered matching the votes expected, and Save and Next" width="375"><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/vxadmin-manual-tallies-tab-filled.png" alt="VxAdmin Manual Tallies tab listing the entered tally by ballot style and voting method with its ballot count" width="375"><figcaption></figcaption></figure>
+{% endhint %}
