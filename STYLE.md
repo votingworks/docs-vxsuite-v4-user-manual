@@ -14,9 +14,14 @@ cite it. IDs are permanent: a new rule takes the next free number in its
 section, and a removed rule's ID is never reused. Each rule states one
 thing; an exception is part of the rule. The Guidance section at the end
 explains the reasons behind rules and covers judgment calls; it is advice,
-not something to flag. Claude and GitBook's Agent both review against this
-file, which is the only copy: after changing it, re-import it into the
-GitBook site's style guide.
+not something to flag.
+
+**Where this guide lives.** Its source is
+[`STYLE.md`](https://github.com/votingworks/docs-vxsuite-v4-user-manual/blob/main/STYLE.md)
+in the `docs-vxsuite-v4-user-manual` repository, which Claude reviews
+against. The GitBook site's style guide, which GitBook's Agent reviews
+against, is an import of that file. Change the guide in the repository,
+then re-import it into GitBook.
 
 ## Voice and Tone
 
@@ -272,8 +277,9 @@ GitBook site's style guide.
 - **UM-1202** Link a section by a relative link with an anchor.
 - **UM-1203** Link a TDP page by GitBook space mention.
 - **UM-1204** Links to VotingWorks source repositories on GitHub are pinned
-  to the latest official release tag (currently `v4.1.1`), never `main`,
-  even for a feature that first appears in a later release.
+  to the latest official release tag (currently `v4.1.1`), never `main` or
+  another tag. Where the target doesn't exist at that tag (a feature that
+  first appears in a later release), leave the link out.
 - **UM-1205** Links into `docs-vxsuite-v4` (datasheets, guides, reports)
   stay on `main`.
 
@@ -340,9 +346,10 @@ Advice and reasons, not rules to flag.
   a page must state who performs it.
 - **Parallel pages:** a change to one device's page is checked against its
   siblings (UM-310, UM-311).
-- **Pinned links** (UM-1204) move to a new release tag all together.
-  `docs-vxsuite-v4` stays on `main` because that repository has no release
-  tags.
+- **Pinned links** (UM-1204) move to a new release tag all together, so
+  every link shows the same release. A link left out because its target
+  was missing at the old tag can be added then. `docs-vxsuite-v4` stays on
+  `main` because that repository has no release tags.
 - **Screenshots come from the gallery.** The screenshots workflow keeps
   files named by gallery ID current (UM-909). Highlighted captures carry a
   `highlight` field in the screenshot catalog, and new ones end in
