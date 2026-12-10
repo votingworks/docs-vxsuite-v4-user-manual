@@ -279,7 +279,8 @@ then re-import it into GitBook.
 - **UM-1204** Links to VotingWorks source repositories on GitHub are pinned
   to the latest official release tag (currently `v4.1.1`), never `main` or
   another tag. Where the target doesn't exist at that tag (a feature that
-  first appears in a later release), leave the link out.
+  first appears in a later release), leave the link out. Exception: this
+  guide's link to its own source, `STYLE.md`, which stays on `main`.
 - **UM-1205** Links into `docs-vxsuite-v4` (datasheets, guides, reports)
   stay on `main`.
 
@@ -349,7 +350,8 @@ Advice and reasons, not rules to flag.
 - **Pinned links** (UM-1204) move to a new release tag all together, so
   every link shows the same release. A link left out because its target
   was missing at the old tag can be added then. `docs-vxsuite-v4` stays on
-  `main` because that repository has no release tags.
+  `main` because that repository has no release tags. This guide's link to
+  `STYLE.md` stays on `main` because `main` is where the guide is changed.
 - **Screenshots come from the gallery.** The screenshots workflow keeps
   files named by gallery ID current (UM-909). Highlighted captures carry a
   `highlight` field in the screenshot catalog, and new ones end in
