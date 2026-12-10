@@ -100,8 +100,10 @@ GitBook site's style guide.
 - **UM-402** No closing period on a checkbox item.
 - **UM-403** Options and alternatives (settings a voter can choose, ways to
   do something) are prose or a bulleted list, not checkboxes.
-- **UM-404** A result is not a checkbox item: state it in a plain sentence
-  after the step it follows. "The polls opened report prints."
+- **UM-404** A result is not a checkbox item: state it in a sentence after
+  the steps, tied to the action that causes it. "After the USB drive is
+  inserted, VxScan automatically begins loading all ballot styles for the
+  election." Not a bare "A report prints."
 - **UM-405** A procedure with phases is a numbered list of bold phase labels
   with the checkboxes nested under each: `1. **Set up the ballot box:**`.
 - **UM-406** A conditional step starts with the condition, without italics:
@@ -113,6 +115,16 @@ GitBook site's style guide.
   "saved" dialog with `Eject USB`) follows that next step.
 - **UM-409** Checklists have one H2 per phase or device, with checkbox items
   as in procedures.
+- **UM-410** Keep a procedure's steps together, and show its screens after
+  the steps and their result, not one after each step. Break the steps for
+  figures only where the screens would otherwise fill more than two rows.
+- **UM-411** Screens the reader sees one after another (a form and its
+  confirmation, a page and the dialog it opens) share a row, in the order
+  the reader sees them. A screen that ends one flow (the screen a login
+  leaves the reader on) belongs with that flow's row.
+- **UM-412** A step only some readers take (one that applies only to some
+  elections) starts its own short procedure, so the result before it is
+  shown to every reader.
 
 ## User Interface
 
@@ -179,21 +191,25 @@ GitBook site's style guide.
 - **UM-714** When a change adds to a screen the page already shows (a new
   section on the diagnostics screen), replace that capture rather than add
   a second.
+- **UM-715** A screenshot shows a working setup: no warning signs, error
+  statuses or disconnected devices. Exceptions: where the text is about the
+  problem (error screens, a failed diagnostic), and a warning the procedure
+  has yet to clear (the USB drive prompt before the step that inserts the
+  USB drive).
 
 ## Highlights
 
 - **UM-801** Highlight the control the step tells the reader to select.
 - **UM-802** At most one highlight per screenshot.
 - **UM-803** No highlight when the control is the screen's only control.
-- **UM-804** No highlight when the control is the one primary
-  (highest-weight) option of a dialog or full-screen prompt, such as
-  `Confirm` over `Cancel`. Exception: on menus and app pages, highlight the
-  control even when it is the primary button.
-- **UM-805** A dialog or prompt step that selects a lesser option, or one of
-  several buttons of equal weight, gets a highlight.
+- **UM-804** Highlight the control even when it is the primary
+  (highest-weight) button of its page, dialog or prompt, such as `Confirm`
+  over `Cancel`.
 - **UM-806** No highlight on result screens or screens shown for reading.
   Exception: mark the one area of a result screen the text asks the reader
   to check (the election information panel after configuring).
+- **UM-807** A highlight outlines only the control or area it marks: the
+  buttons of a toolbar, not the full width of the bar.
 
 ## Figure Markup
 
@@ -352,3 +368,15 @@ Advice and reasons, not rules to flag.
   shapes (16:10 on VxAdmin, VxCentralScan and VxPrint, 16:9 on VxScan, 9:16
   on VxMark and VxMarkScan), and a 4:3 or 3:4 photo beside any of them
   renders at a different height.
+- **Steps first, then screens** (UM-410 to UM-412). A figure after every
+  step makes a procedure hard to follow at a glance and a page long. The
+  reader does the steps, then checks the row of screens against what they
+  see.
+- **Highlights on primary buttons** (UM-804). This guide used to skip the
+  highlight on a dialog's one primary button, as obvious. The highlight
+  still helps: it ties the screenshot to the step that names the button.
+  UM-805, which covered a dialog's lesser options, is retired; UM-801 and
+  UM-804 cover every case.
+- **Happy-path screenshots** (UM-715). A warning sign in a screenshot makes
+  a reader with a working device wonder what's wrong, and one with a real
+  problem think it's normal.
