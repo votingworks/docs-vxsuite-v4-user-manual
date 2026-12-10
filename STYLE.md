@@ -20,9 +20,9 @@ GitBook site's style guide.
 
 ## Voice and Tone
 
-- **UM-101** Address the reader as "you", and write steps as imperatives:
-  "You will create election manager and poll worker cards." "Insert the
-  poll worker card."
+- **UM-101** Address the reader as "you": "You will create election manager
+  and poll worker cards." Write steps as imperatives: "Insert the poll
+  worker card."
 - **UM-102** Contractions are fine ("you'll", "doesn't").
 - **UM-103** Don't write "simply", "just" or "easy".
 - **UM-104** No exclamation marks.
