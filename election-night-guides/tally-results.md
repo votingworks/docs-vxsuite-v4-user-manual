@@ -20,7 +20,7 @@ After loading all CVRs, there should typically be results loaded for every singl
 
 <div><figure><img src="../.gitbook/assets/vxadmin-tally-screen-empty-highlighted.png" alt="VxAdmin Tally screen on the Cast Vote Records tab with no CVRs loaded for any location, with the Load button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-load-cvrs-load-highlighted.png" alt="Load CVRs screen listing a CVR export found on the USB drive with its Load button highlighted" width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/vxadmin-cvrs-loaded-highlighted.png" alt="Tally screen after loading, with the CVR export marked Loaded and the Done button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-tally-screen-with-cvrs.png" alt="Tally screen listing polling places with CVRs loaded for North Lincoln" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxadmin-cvrs-loaded-highlighted.png" alt="Tally screen after loading, with the CVR export marked Loaded and the Done button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-tally-screen-with-cvrs.png" alt="Tally screen listing five polling places, each with CVRs loaded" width="375"><figcaption></figcaption></figure></div>
 
 You may search the list of polling places by typing in the "Search Locations" bar. You may also filter the list of polling places to only those that have already been loaded by selecting `Loaded` or only those that have not been loaded by selecting `Pending`.
 

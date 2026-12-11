@@ -80,7 +80,7 @@ Adjudicators can log in with either an election manager card or a poll worker ca
 
 You can monitor the progress of adjudication from the `Adjudication` screen at the host. You can also see the status of each station, e.g., "Locked" or "Adjudicating".
 
-<figure><img src="../.gitbook/assets/vxadmin-adjudication-multi-station-online.png" alt="VxAdmin Adjudication screen with multi-station online and stations Active, Adjudicating, Locked or Disconnected." width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxadmin-adjudication-multi-station-online.png" alt="VxAdmin Adjudication screen with multi-station online and stations Active, Adjudicating and Locked." width="375"><figcaption></figcaption></figure>
 
 When adjudication is done for the day, turn off multi-station adjudication:
 

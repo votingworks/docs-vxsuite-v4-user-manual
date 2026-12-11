@@ -68,7 +68,7 @@ The host VxAdmin lists each networked VxCentralScan and its status. To see the l
 
 For each VxCentralScan, the list shows its polling place, its status, the number of CVRs and batches the host has received from it, and when it was last seen. Each VxCentralScan you use should show as "Connected". If one shows as "Offline", check its network status as described in [Check the Connection](#check-the-connection).
 
-<figure><img src="../.gitbook/assets/vxadmin-networked-scanners-screen.png" alt="Host VxAdmin Tally screen on the Networked Scanners tab listing three VxCentralScans, two Connected and one Offline" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxadmin-networked-scanners-screen.png" alt="Host VxAdmin Tally screen on the Networked Scanners tab listing three VxCentralScans, all Connected" width="375"><figcaption></figcaption></figure>
 
 CVRs sent by a networked VxCentralScan appear on the host VxAdmin's `Tally` screen without loading a USB drive; see [Tally Results](../election-night-guides/tally-results.md "mention").
 
