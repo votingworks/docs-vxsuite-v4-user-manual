@@ -128,10 +128,9 @@ then re-import it into GitBook.
 - **UM-411** A row of screens is one path through the interface: each screen
   is what the reader sees after acting on the one before it (a page and the
   dialog it opens, a form and its confirmation), in that order. A row never
-  mixes screens from different lists of steps, screens from different parts
-  of the application, or screens that are alternatives to each other. A
-  screen that ends one flow (the screen a login leaves the reader on)
-  belongs with that flow's row.
+  mixes screens from different lists of steps or from different parts of
+  the application. A screen that ends one flow (the screen a login leaves
+  the reader on) belongs with that flow's row.
 - **UM-412** A step only some readers take (one that applies only to some
   elections) starts its own short procedure, so the result before it is
   shown to every reader.
@@ -141,7 +140,9 @@ then re-import it into GitBook.
   sentence ahead of the screen whose button causes it.
 - **UM-414** Where one screen leads to different results depending on the
   reader's choice (the type of card to program), show that screen on its
-  own, say which choice gives which result, then show the results.
+  own, say which choice gives which result, then show the results. The
+  results can share a row with each other, never with the screen that leads
+  to them.
 - **UM-415** A figure that illustrates a sentence, not a step (a consequence
   that shows up elsewhere in the application), directly follows that
   sentence, in its own row.
