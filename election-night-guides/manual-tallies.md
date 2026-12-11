@@ -20,11 +20,11 @@ To enter tallies manually:
 
 Each contest starts with the "Ballot Count" of the previous contest, so change it only for a contest whose ballot count differs.
 
-Repeat these steps for any additional ballot styles, precincts, and voting methods.
-
 <div><figure><img src="../.gitbook/assets/vxadmin-manual-tallies-tab-empty.png" alt="VxAdmin Tally screen on the Manual Tallies tab with no tallies entered and empty ballot style and method selectors." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-manual-tallies-metadata-selection-highlighted.png" alt="VxAdmin Manual Tallies tab with a ballot style and voting method chosen and the Enter Tallies button highlighted." width="375"><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/vxadmin-manual-tallies-contest-highlighted.png" alt="Edit Tallies contest screen with the Ballot Count and vote counts entered, the votes entered matching the votes expected, and the Save & Next button highlighted" width="375"><figcaption></figcaption></figure>
+
+Repeat these steps for any additional ballot styles, precincts, and voting methods.
 
 {% hint style="info" %}
 In a contest where voters can vote for more than one candidate, enter the number of seats as overvotes for each overvoted ballot.
