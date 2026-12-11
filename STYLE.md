@@ -266,7 +266,9 @@ then re-import it into GitBook.
 - **UM-1102** A space between a number and its unit: "120 V", "64 GB",
   "5 mm", "100 °F".
 - **UM-1103** An en dash for ranges: "105–177 gsm".
-- **UM-1104** An em dash without spaces in prose.
+- **UM-1104** An em dash without spaces in prose:
+  "start scanning—if streaks are detected". Not a hyphen or an en dash with
+  spaces around it: "start scanning - if streaks are detected".
 - **UM-1105** "e.g.," and "i.e.," with a comma. Not "ex." or "aka".
 - **UM-1106** The Oxford comma: "VxAdmin, VxCentralScan, and VxPrint".
 
