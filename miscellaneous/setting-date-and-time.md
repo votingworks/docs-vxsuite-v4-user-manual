@@ -12,4 +12,4 @@ The `Set Date and Time` button is in the `Settings` menu on VxAdmin, VxCentralSc
 * [ ] Update the date and time
 * [ ] Select `Save`
 
-<figure><img src="../.gitbook/assets/vxadmin-set-date-and-time.png" alt="Set Date and Time dialog with date, time and time zone dropdowns and Cancel and Save buttons." width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxadmin-set-date-and-time-highlighted.png" alt="Set Date and Time dialog with date, time and time zone dropdowns and the Save button highlighted." width="375"><figcaption></figcaption></figure>

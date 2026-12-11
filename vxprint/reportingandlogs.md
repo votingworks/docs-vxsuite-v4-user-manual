@@ -20,6 +20,6 @@ To save logs:
 * [ ] Select a log format (VotingWorks recommends the `Default` format unless instructed otherwise)
 * [ ] Select `Save`
 
-VxPrint saves the logs to the USB drive.
+<div><figure><img src="../.gitbook/assets/vxprint-em-settings-save-logs-highlighted.png" alt="VxPrint Settings screen with the Save Logs button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxprint-em-settings-save-logs-modal-highlighted.png" alt="VxPrint Save Logs dialog with log format options and the Save button highlighted" width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/vxprint-em-settings-save-logs-highlighted.png" alt="VxPrint Settings screen with the Save Logs button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxprint-em-settings-save-logs-modal.png" alt="VxPrint Save Logs dialog with log format options and Cancel and Save buttons" width="375"><figcaption></figcaption></figure></div>
+After you select `Save`, VxPrint saves the logs to the USB drive.

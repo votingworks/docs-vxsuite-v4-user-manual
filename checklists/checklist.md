@@ -39,7 +39,7 @@ For details, see [Open Polls](../election-day-guides/opening-polls.md "mention")
 * [ ] Insert the poll worker card
 * [ ] Select `Open Polls`
 
-The polls opened report prints.
+After you select `Open Polls`, VxScan prints the polls opened report.
 
 * [ ] Tear to remove the report
 * [ ] If needed, select `Print Another Copy` to print more
@@ -58,7 +58,7 @@ Instruct the voter to insert their ballot in any orientation. If the ballot scan
 * [ ] Insert the poll worker card
 * [ ] Select `Close Polls`
 
-The polls closed report prints.
+After you select `Close Polls`, VxScan prints the polls closed report.
 
 * [ ] Tear to remove the report
 * [ ] If needed, select `Print Another Copy` to print more

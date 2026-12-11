@@ -24,9 +24,11 @@ An unconfigured machine prompts you to insert an election manager card to log in
 * [ ] Insert an election manager card
 * [ ] Insert a USB drive with the configuration package saved from VxAdmin
 
+<div><figure><img src="../.gitbook/assets/vxmark-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxMark" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmark-em-insert-usb.png" alt="Prompt to insert a USB drive containing a configuration package" width="188"><figcaption></figcaption></figure></div>
+
 After the USB drive is inserted, VxMark automatically begins loading all ballot styles for the election. After the configuration package is done loading, the election manager menu appears and VxMark is in test ballot mode.
 
-<div><figure><img src="../.gitbook/assets/vxmark-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxMark" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmark-em-insert-usb.png" alt="Prompt to insert a USB drive containing a configuration package" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmark-em-menu-no-polling-place.png" alt="Election Manager Menu with no polling place selected and Test Ballot Mode active" width="188"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxmark-em-menu-no-polling-place.png" alt="Election Manager Menu with no polling place selected and Test Ballot Mode active" width="188"><figcaption></figcaption></figure>
 
 ## Select a Polling Place
 
@@ -52,7 +54,7 @@ To remove the election configuration and all election data from VxMark:
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-<div><figure><img src="../.gitbook/assets/vxmark-em-menu-unconfigure-highlighted.png" alt="Election Manager Menu with the Unconfigure Machine button highlighted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmark-em-unconfigure-modal.png" alt="VxMark election manager menu with the Unconfigure Machine confirmation dialog and Delete All Election Data button." width="188"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxmark-em-menu-unconfigure-highlighted.png" alt="Election Manager Menu with the Unconfigure Machine button highlighted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmark-em-unconfigure-modal-highlighted.png" alt="VxMark election manager menu with the Unconfigure Machine confirmation dialog and the Delete All Election Data button highlighted." width="188"><figcaption></figcaption></figure></div>
 
 You can now configure VxMark with a different election package.
 

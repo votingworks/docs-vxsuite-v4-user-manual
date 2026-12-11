@@ -19,15 +19,13 @@ Once the configuration package is saved to a USB drive, you can load the file to
 * [ ] Turn on the VxCentralScan laptop
 * [ ] Insert an election manager card to unlock the machine
 
-<div><figure><img src="../.gitbook/assets/vxcentralscan-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxCentralScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/photo-laptop-insert-smart-card.jpg" alt="Hand inserting a System Administrator smart card, chip first, into the laptop card reader." width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/photo-laptop-insert-smart-card.jpg" alt="Hand inserting a System Administrator smart card, chip first, into the laptop card reader." width="375"><figcaption></figcaption></figure>
 
 * [ ] Insert a USB drive with the configuration package saved from VxAdmin
 
-The configuration package loads automatically.
+<div><figure><img src="../.gitbook/assets/vxcentralscan-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxCentralScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-em-insert-usb.png" alt="Election manager prompt to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure></div>
 
-<figure><img src="../.gitbook/assets/vxcentralscan-em-insert-usb.png" alt="Election manager prompt to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure>
-
-VxCentralScan is now configured and in test ballot mode. The election summary information (name, date, jurisdiction, etc.) is shown in the bottom left corner of the screen.
+After the USB drive is inserted, VxCentralScan automatically loads the configuration package. VxCentralScan is now configured and in test ballot mode. The election summary information (name, date, jurisdiction, etc.) is shown in the bottom left corner of the screen.
 
 * [ ] Confirm that the election summary information is correct
 
@@ -39,7 +37,7 @@ There's usually no need to set the polling place on VxCentralScan. For most juri
 
 ## Set the Ballot Mode
 
-When testing is complete, switch VxCentralScan to official ballot mode on the `Settings` screen:
+When testing is complete, switch VxCentralScan to official ballot mode on the `Settings` screen.
 
 <figure><img src="../.gitbook/assets/vxcentralscan-em-settings-official-ballot-mode-button.png" alt="VxCentralScan Settings screen in test ballot mode with the Official Ballot Mode toggle highlighted." width="375"><figcaption></figcaption></figure>
 
@@ -56,7 +54,7 @@ To remove the election configuration and all election data from VxCentralScan:
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-<div><figure><img src="../.gitbook/assets/vxcentralscan-em-settings-unconfigure-machine-button.png" alt="VxCentralScan Settings screen with the Unconfigure Machine button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-em-settings-confirm-unconfigure-modal.png" alt="Unconfigure Machine dialog" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxcentralscan-em-settings-unconfigure-machine-button.png" alt="VxCentralScan Settings screen with the Unconfigure Machine button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-em-settings-confirm-unconfigure-modal-highlighted.png" alt="Unconfigure Machine dialog, with the Delete All Election Data button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 You can now configure VxCentralScan with a different election package.
 
