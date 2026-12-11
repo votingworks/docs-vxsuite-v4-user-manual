@@ -13,9 +13,13 @@ To open the polls:
 * [ ] Insert the poll worker card into the card reader
 * [ ] Select `Open Polls`
 
+<figure><img src="../.gitbook/assets/photo-vxscan-insert-poll-worker-card.jpg" alt="Hand inserting a Poll Worker smart card into the VxScan card reader slot" width="375"><figcaption><p>Insert poll worker card</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/vxscan-open-polls-prompt-highlighted.png" alt="VxScan poll worker prompt asking Do you want to open the polls, with the Open Polls button highlighted" width="375"><figcaption></figcaption></figure>
+
 After you select `Open Polls`, VxScan starts printing the polls opened report.
 
-<div><figure><img src="../.gitbook/assets/photo-vxscan-insert-poll-worker-card.jpg" alt="Hand inserting a Poll Worker smart card into the VxScan card reader slot" width="375"><figcaption><p>Insert poll worker card</p></figcaption></figure> <figure><img src="../.gitbook/assets/photo-vxscan-polls-opened-report-printing.jpg" alt="VxScan screen showing Opening Polls with the polls opened report emerging from the printer slot" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/photo-vxscan-polls-opened-report-printing.jpg" alt="VxScan screen showing Opening Polls with the polls opened report emerging from the printer slot" width="375"><figcaption></figcaption></figure>
 
 * [ ] Gently tear the report against the tear bar
 * [ ] If you see the `Print Next Copy` button, select it, gently tear off that copy, and repeat until the button no longer appears
@@ -23,9 +27,9 @@ After you select `Open Polls`, VxScan starts printing the polls opened report.
 * [ ] Remove the poll worker card
 * [ ] Verify the polling place name and election date are correct in the bottom left corner
 
-The polls are now open. The number of ballots scanned should be zero.
+<figure><img src="../.gitbook/assets/vxscan-polls-opened.png" alt="VxScan Polls Opened screen confirming the report printed, with Print Another Copy" width="375"><figcaption></figcaption></figure>
 
-<div><figure><img src="../.gitbook/assets/vxscan-open-polls-prompt-highlighted.png" alt="VxScan poll worker prompt asking Do you want to open the polls, with the Open Polls button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-polls-opened.png" alt="VxScan Polls Opened screen confirming the report printed, with Print Another Copy" width="375"><figcaption></figcaption></figure></div>
+The polls are now open. The number of ballots scanned should be zero.
 
 <figure><img src="../.gitbook/assets/vxscan-insert-ballot.png" alt="VxScan Insert Your Ballot screen with the election name, date, and polling place in the footer" width="375"><figcaption></figcaption></figure>
 

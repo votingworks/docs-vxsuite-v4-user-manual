@@ -42,11 +42,11 @@ To save the recommended VxAdmin files, follow these steps when logged in as an e
 * [ ] Select a log format (VotingWorks recommends the `Default` format unless instructed otherwise)
 * [ ] Select `Save`
 
-After you select `Save`, the machine log files are saved in the `/logs` folder on the USB drive.
-
 <div><figure><img src="../.gitbook/assets/vxadmin-reports-full-election-tally-highlighted.png" alt="VxAdmin Election Reports screen with the Full Election Tally Report button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-full-election-tally-report-export-pdf-csv-highlighted.png" alt="VxAdmin Full Election Tally Report preview with the Export Report PDF and Export Report CSV buttons highlighted" width="375"><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/vxadmin-em-settings-save-logs-highlighted.png" alt="VxAdmin election manager Settings screen with the Save Logs button highlighted" width="375"><figcaption></figcaption></figure>
+
+After you select `Save`, the machine log files are saved in the `/logs` folder on the USB drive.
 
 ### VxScan CVR Files
 
