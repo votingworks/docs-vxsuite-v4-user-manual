@@ -18,13 +18,13 @@ An unconfigured machine prompts you to insert an election manager card to log in
 * [ ] Insert an election manager card
 * [ ] Insert a USB drive with the configuration package saved from VxAdmin
 
-<div><figure><img src="../.gitbook/assets/vxscan-unconfigured-screen.png" alt="VxScan unconfigured screen prompting to insert an election manager card to configure VxScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-insert-usb.png" alt="VxScan screen prompting to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure></div>
-
 {% hint style="info" %}
 Only one USB drive should be plugged into VxScan at a time. The other USB port is designed as a backup in the event of a failure.
 {% endhint %}
 
 After the USB drive is inserted, VxScan automatically begins loading all ballot styles for the election. After the configuration package is done loading, the election manager menu appears and VxScan is in test ballot mode.
+
+<div><figure><img src="../.gitbook/assets/vxscan-unconfigured-screen.png" alt="VxScan unconfigured screen prompting to insert an election manager card to configure VxScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-insert-usb.png" alt="VxScan screen prompting to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/vxscan-em-election-manager-menu.png" alt="VxScan election manager Configuration tab after loading the configuration package" width="375"><figcaption></figcaption></figure>
 
@@ -54,9 +54,9 @@ There are two ways to remove the election configuration and all election data fr
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-<div><figure><img src="../.gitbook/assets/vxscan-em-unconfigure-machine-button.png" alt="VxScan election manager Configuration tab with the Unconfigure Machine button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-unconfigure-machine-modal.png" alt="VxScan election manager Unconfigure Machine dialog with Cancel and Delete All Election Data" width="375"><figcaption></figcaption></figure></div>
-
 You can now configure VxScan with a different election package.
+
+<div><figure><img src="../.gitbook/assets/vxscan-em-unconfigure-machine-button.png" alt="VxScan election manager Configuration tab with the Unconfigure Machine button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-unconfigure-machine-modal-highlighted.png" alt="VxScan election manager Unconfigure Machine dialog with the Delete All Election Data button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 ### Remove as a System Administrator
 
@@ -64,6 +64,6 @@ You can now configure VxScan with a different election package.
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-<div><figure><img src="../.gitbook/assets/vxscan-sa-unconfigure-machine-button.png" alt="VxScan System Administrator Menu with the Unconfigure Machine button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-sa-unconfigure-machine-modal.png" alt="VxScan system administrator Unconfigure Machine dialog with Cancel and Delete All Election Data" width="375"><figcaption></figcaption></figure></div>
-
 You can now configure VxScan with a different election package.
+
+<div><figure><img src="../.gitbook/assets/vxscan-sa-unconfigure-machine-button.png" alt="VxScan System Administrator Menu with the Unconfigure Machine button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-sa-unconfigure-machine-modal-highlighted.png" alt="VxScan system administrator Unconfigure Machine dialog with the Delete All Election Data button highlighted" width="375"><figcaption></figcaption></figure></div>
