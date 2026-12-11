@@ -28,13 +28,15 @@ The ballots need to be in a neat stack, unfolded and lying flat, but ballots can
 
 After you select `Start Scanning`, the "Sheets" count goes up as the scanner processes each ballot.
 
+<figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-scanning.png" alt="Scan Ballots screen actively scanning a batch with a Pause Scanning button" width="375"><figcaption></figcaption></figure>
+
 Once the input tray is empty, you have the option to save the batch, discard the batch, or continue scanning:
 
 * `Save Batch` - Finalizes the batch and its cast vote records (CVRs). This is the most common choice.
 * `Continue Scanning` - Continues scanning with any ballots added to the input tray. This is typically used when a batch is too large to fit in the input tray and must be split into multiple loads.
 * `Discard Batch` - Erases all data related to the batch. Use this if the batch needs to be rescanned or was scanned accidentally.
 
-<div><figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-scanning.png" alt="Scan Ballots screen actively scanning a batch with a Pause Scanning button" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-batch-complete.png" alt="Scan Ballots screen paused with input tray empty and Save Batch, Continue Scanning, Discard Batch" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-batch-complete.png" alt="Scan Ballots screen paused with input tray empty and Save Batch, Continue Scanning, Discard Batch" width="375"><figcaption></figcaption></figure>
 
 After saving a batch:
 

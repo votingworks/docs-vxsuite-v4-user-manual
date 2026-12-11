@@ -23,11 +23,11 @@ Once the configuration package is saved to a USB drive, you can load the file to
 
 * [ ] Insert a USB drive with the configuration package saved from VxAdmin
 
+<div><figure><img src="../.gitbook/assets/vxcentralscan-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxCentralScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-em-insert-usb.png" alt="Election manager prompt to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure></div>
+
 After the USB drive is inserted, VxCentralScan automatically loads the configuration package. VxCentralScan is now configured and in test ballot mode. The election summary information (name, date, jurisdiction, etc.) is shown in the bottom left corner of the screen.
 
 * [ ] Confirm that the election summary information is correct
-
-<div><figure><img src="../.gitbook/assets/vxcentralscan-unconfigured-screen.png" alt="Unconfigured screen asking to insert an election manager card to configure VxCentralScan" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-em-insert-usb.png" alt="Election manager prompt to insert a USB drive containing a configuration package" width="375"><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-test-mode-election-info-highlight.png" alt="VxCentralScan Scan Ballots screen in test ballot mode with the election summary information in the bottom left corner highlighted" width="375"><figcaption></figcaption></figure>
 
@@ -39,9 +39,11 @@ There's usually no need to set the polling place on VxCentralScan. For most juri
 
 When testing is complete, switch VxCentralScan to official ballot mode on the `Settings` screen.
 
+<figure><img src="../.gitbook/assets/vxcentralscan-em-settings-official-ballot-mode-button.png" alt="VxCentralScan Settings screen in test ballot mode with the Official Ballot Mode toggle highlighted." width="375"><figcaption></figcaption></figure>
+
 The `Scan Ballots` page should show zeroes for "Total Batches" and "Total Sheets," and there should also be no test ballot mode banner. VxCentralScan is now ready for the election.
 
-<div><figure><img src="../.gitbook/assets/vxcentralscan-em-settings-official-ballot-mode-button.png" alt="VxCentralScan Settings screen in test ballot mode with the Official Ballot Mode toggle highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-empty-batch-stats-highlight.png" alt="Scan Ballots screen ready to scan with the Total Batches and Total Sheets counters highlighted" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-empty-batch-stats-highlight.png" alt="Scan Ballots screen ready to scan with the Total Batches and Total Sheets counters highlighted" width="375"><figcaption></figcaption></figure>
 
 ## Remove Configuration and Election Data
 
