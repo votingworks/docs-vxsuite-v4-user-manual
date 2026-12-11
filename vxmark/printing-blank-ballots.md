@@ -34,14 +34,14 @@ To print a blank ballot from a barcode:
 * [ ] Insert a poll worker card into the card reader in the back right
 * [ ] Scan the voter's ballot style barcode with the barcode reader
 
-VxMark opens the "Blank Ballot Printing" screen with the ballot style, precinct, and language from the barcode. They can't be changed on this screen.
+After the barcode is scanned, VxMark opens the "Blank Ballot Printing" screen with the ballot style, precinct, and language from the barcode. They can't be changed on this screen.
 
 * [ ] Check that the ballot style and language are the ones the voter needs
 * [ ] Select `Print Ballot`
 * [ ] Remove the printed ballot from the printer
 * [ ] Select `Done`
 
-VxMark returns to the poll worker menu. To cancel without printing, select `Back`.
+After you select `Done`, VxMark returns to the poll worker menu. To cancel without printing, select `Back`.
 
 <figure><img src="../.gitbook/assets/vxmark-print-blank-ballot-barcode-scanned-highlighted.png" alt="Blank Ballot Printing screen opened from a scanned barcode, with the precinct and language filled in and locked, and Print Ballot highlighted" width="188"><figcaption></figcaption></figure>
 

@@ -12,7 +12,7 @@ To change the language from English to another language:
 * [ ] Select the preferred language from the language buttons that appear
 * [ ] Select `Done`
 
-<figure><img src="../.gitbook/assets/vxmark-voting-language-settings.png" alt="Select Your Ballot Language screen with English selected and a Done button" width="188"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxmark-voting-language-settings-highlighted.png" alt="Select Your Ballot Language screen with English selected and the Done button highlighted" width="188"><figcaption></figcaption></figure>
 
 ## Visual Settings
 
