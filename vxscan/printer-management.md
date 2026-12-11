@@ -2,11 +2,15 @@
 
 To replace a paper roll or print a test page, select the `Printer` tab in the election manager menu and select `Load Paper` or `Print Test Page`.
 
-If loading a new paper roll, the screen walks you through removing the paper roll holder and loading a new paper roll. Select `Print Test Page` to confirm the paper was loaded properly.
+<figure><img src="../.gitbook/assets/vxscan-em-printer-tab-load-paper-highlighted.png" alt="VxScan election manager Printer tab with the Load Paper button highlighted" width="375"><figcaption></figcaption></figure>
 
-<div><figure><img src="../.gitbook/assets/vxscan-em-printer-tab-load-paper-highlighted.png" alt="VxScan election manager Printer tab with the Load Paper button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-printer-remove-roll-holder.png" alt="VxScan Remove Paper Roll Holder dialog with instructions for opening the access door" width="375"><figcaption></figcaption></figure></div>
+If loading a new paper roll, the screen walks you through removing the paper roll holder and loading a new paper roll.
 
-<div><figure><img src="../.gitbook/assets/vxscan-em-printer-load-new-roll.png" alt="VxScan election manager Load New Paper Roll dialog with loading instructions" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-printer-paper-detected-highlighted.png" alt="VxScan election manager Paper Detected dialog offering to print a test page, with the Print Test Page button highlighted" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxscan-em-printer-remove-roll-holder.png" alt="VxScan Remove Paper Roll Holder dialog with instructions for opening the access door" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-em-printer-load-new-roll.png" alt="VxScan election manager Load New Paper Roll dialog with loading instructions" width="375"><figcaption></figcaption></figure></div>
+
+Select `Print Test Page` to confirm the paper was loaded properly.
+
+<figure><img src="../.gitbook/assets/vxscan-em-printer-paper-detected-highlighted.png" alt="VxScan election manager Paper Detected dialog offering to print a test page, with the Print Test Page button highlighted" width="375"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 The paper roll can be replaced at any point of time, with the machine turned on or off. Using the election manager printer flow is not required but can be helpful for someone who needs step-by-step instructions or wants to print a test page.
