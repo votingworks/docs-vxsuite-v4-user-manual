@@ -41,9 +41,9 @@ After the barcode is scanned, VxMark opens the "Blank Ballot Printing" screen wi
 * [ ] Remove the printed ballot from the printer
 * [ ] Select `Done`
 
-After you select `Done`, VxMark returns to the poll worker menu. To cancel without printing, select `Back`.
-
 <figure><img src="../.gitbook/assets/vxmark-print-blank-ballot-barcode-scanned-highlighted.png" alt="Blank Ballot Printing screen opened from a scanned barcode, with the precinct and language filled in and locked, and Print Ballot highlighted" width="188"><figcaption></figcaption></figure>
+
+After you select `Done`, VxMark returns to the poll worker menu. To cancel without printing, select `Back`.
 
 {% hint style="info" %}
 VxMark ignores a scan if the polls are not open, no poll worker card is inserted, a voting session is active, or the ballot style isn't available at this machine's polling place. It also ignores another scan until you select `Done` or `Back` for the current one.

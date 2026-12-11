@@ -24,9 +24,11 @@ An unconfigured machine prompts you to insert an election manager card to log in
 * [ ] Insert an election manager card
 * [ ] Insert a USB drive with the configuration package saved from VxAdmin
 
+<div><figure><img src="../.gitbook/assets/vxmarkscan-unconfigured-screen.png" alt="Unconfigured VxMarkScan prompting to insert an election manager card" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-insert-usb.png" alt="Prompt to insert a USB drive containing a configuration package" width="188"><figcaption></figcaption></figure></div>
+
 After the USB drive is inserted, VxMarkScan automatically begins loading all ballot styles for the election. After the configuration package is done loading, the election manager menu appears and VxMarkScan is in test ballot mode.
 
-<div><figure><img src="../.gitbook/assets/vxmarkscan-unconfigured-screen.png" alt="Unconfigured VxMarkScan prompting to insert an election manager card" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-insert-usb.png" alt="Prompt to insert a USB drive containing a configuration package" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-menu-no-polling-place.png" alt="Election Manager Menu with no polling place selected and Test Ballot Mode active" width="188"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxmarkscan-em-menu-no-polling-place.png" alt="Election Manager Menu with no polling place selected and Test Ballot Mode active" width="188"><figcaption></figcaption></figure>
 
 ## Select a Polling Place
 
@@ -52,9 +54,9 @@ To remove the election configuration and all election data from VxMarkScan:
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-You can now configure VxMarkScan with a different election package.
-
 <div><figure><img src="../.gitbook/assets/vxmarkscan-em-menu-unconfigure-highlighted.png" alt="VxMarkScan election manager menu with the Unconfigure Machine button highlighted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-unconfigure-modal-highlighted.png" alt="VxMarkScan election manager menu with the Unconfigure Machine confirmation dialog and the Delete All Election Data button highlighted." width="188"><figcaption></figcaption></figure></div>
+
+You can now configure VxMarkScan with a different election package.
 
 {% hint style="info" %}
 The system administrator card can also be used to unconfigure the machine, which may be useful if the election manager card for a previous election is no longer available.

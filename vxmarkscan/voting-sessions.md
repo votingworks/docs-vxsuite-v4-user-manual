@@ -14,14 +14,16 @@ To start a new voting session on VxMarkScan:
 * [ ] Select the voter's ballot style
 * [ ] When prompted, feed one sheet of paper into the front input tray
 
+<div><figure><img src="../.gitbook/assets/vxmarkscan-unauthenticated-polls-opened.png" alt="VxMarkScan Insert Card screen shown while polls are open and no card is inserted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-pw-start-voting-session-button.png" alt="VxMarkScan poll worker menu with the ballot style button under Start a New Voting Session highlighted" width="188"><figcaption></figcaption></figure></div>
+
+<div><figure><img src="../.gitbook/assets/vxmarkscan-pw-load-ballot-sheet.png" alt="VxMarkScan Load Ballot Sheet prompt asking to feed one sheet into the front input tray" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-pw-loading-sheet.png" alt="VxMarkScan Loading Sheet screen with a spinner while the ballot sheet is pulled in" width="188"><figcaption></figcaption></figure></div>
+
 Once the sheet is loaded, the screen shows that the voting session is active.
 
 * [ ] Review the precinct and ballot style to ensure it was selected correctly for the voter
 * [ ] Remove the poll worker card
 
-<div><figure><img src="../.gitbook/assets/vxmarkscan-unauthenticated-polls-opened.png" alt="VxMarkScan Insert Card screen shown while polls are open and no card is inserted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-pw-start-voting-session-button.png" alt="VxMarkScan poll worker menu with the ballot style button under Start a New Voting Session highlighted" width="188"><figcaption></figcaption></figure></div>
-
-<div><figure><img src="../.gitbook/assets/vxmarkscan-pw-load-ballot-sheet.png" alt="VxMarkScan Load Ballot Sheet prompt asking to feed one sheet into the front input tray" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-pw-loading-sheet.png" alt="VxMarkScan Loading Sheet screen with a spinner while the ballot sheet is pulled in" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-pw-remove-card-to-vote.png" alt="VxMarkScan Remove Card to Begin Voting Session screen showing the selected ballot style" width="188"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxmarkscan-pw-remove-card-to-vote.png" alt="VxMarkScan Remove Card to Begin Voting Session screen showing the selected ballot style" width="188"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 If the wrong ballot style or precinct was selected, insert the poll worker card (if not already inserted) and select `Cancel Voting Session` to return to the poll worker menu.
