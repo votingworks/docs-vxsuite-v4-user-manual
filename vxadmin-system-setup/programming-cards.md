@@ -71,11 +71,13 @@ For each election, you will create election manager and poll worker cards specif
 * [ ] Insert the card you want to program
 * [ ] Select the button for the type of card you want to program
 
+<figure><img src="../.gitbook/assets/vxadmin-smart-cards-blank-card.png" alt="VxAdmin Smart Cards screen with a blank card inserted and Program New Card buttons shown." width="375"><figcaption></figcaption></figure>
+
 When creating an election manager or system administrator card, the screen shows you a unique PIN for that card. Keep the PIN secure. When creating a poll worker card, the screen confirms the card is created.
 
-<div><figure><img src="../.gitbook/assets/vxadmin-smart-cards-blank-card.png" alt="VxAdmin Smart Cards screen with a blank card inserted and Program New Card buttons shown." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-smart-cards-sa-programmed.png" alt="VxAdmin Smart Cards screen after programming a system administrator card, showing the new PIN." width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxadmin-smart-cards-sa-programmed.png" alt="VxAdmin Smart Cards screen after programming a system administrator card, showing the new PIN." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-smart-cards-em-programmed.png" alt="VxAdmin Smart Cards screen after programming an election manager card, showing the new PIN." width="375"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../.gitbook/assets/vxadmin-smart-cards-em-programmed.png" alt="VxAdmin Smart Cards screen after programming an election manager card, showing the new PIN." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-smart-cards-pw-programmed.png" alt="VxAdmin Smart Cards screen after programming a poll worker card, prompting to remove the card." width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/vxadmin-smart-cards-pw-programmed.png" alt="VxAdmin Smart Cards screen after programming a poll worker card, prompting to remove the card." width="375"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 If VxAdmin is not configured with an election, you can only program system administrator cards because election manager and poll worker cards are election-specific.

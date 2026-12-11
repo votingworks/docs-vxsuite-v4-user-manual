@@ -16,9 +16,9 @@ Formatting the USB drive deletes all files on the USB drive.
 * [ ] Select `Format USB Drive`
 * [ ] Select `Format USB Drive` to confirm
 
-After you select `Format USB Drive` to confirm, VxAdmin confirms that your USB drive is ready for use. Repeat these steps for all other USB drives.
-
 <div><figure><img src="../.gitbook/assets/vxadmin-format-usb-drive-button.png" alt="VxAdmin Settings screen with the Format USB Drive button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-confirm-format-usb-drive-modal-highlighted.png" alt="VxAdmin Format USB Drive confirmation dialog, with the Format USB Drive button highlighted." width="375"><figcaption></figcaption></figure></div>
+
+After you select `Format USB Drive` to confirm, VxAdmin confirms that your USB drive is ready for use. Repeat these steps for all other USB drives.
 
 <figure><img src="../.gitbook/assets/vxadmin-usb-drive-formatted.png" alt="VxAdmin USB Drive Formatted dialog confirming the drive can now be used with VotingWorks components" width="375"><figcaption></figcaption></figure>
 
