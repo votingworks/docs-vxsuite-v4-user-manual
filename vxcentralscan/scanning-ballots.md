@@ -26,9 +26,7 @@ The ballots need to be in a neat stack, unfolded and lying flat, but ballots can
 
 * [ ] Select `Start Scanning`
 
-The "Sheets" count goes up as the scanner processes each ballot.
-
-<figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-scanning.png" alt="Scan Ballots screen actively scanning a batch with a Pause Scanning button" width="375"><figcaption></figcaption></figure>
+After you select `Start Scanning`, the "Sheets" count goes up as the scanner processes each ballot.
 
 Once the input tray is empty, you have the option to save the batch, discard the batch, or continue scanning:
 
@@ -36,7 +34,7 @@ Once the input tray is empty, you have the option to save the batch, discard the
 * `Continue Scanning` - Continues scanning with any ballots added to the input tray. This is typically used when a batch is too large to fit in the input tray and must be split into multiple loads.
 * `Discard Batch` - Erases all data related to the batch. Use this if the batch needs to be rescanned or was scanned accidentally.
 
-<figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-batch-complete.png" alt="Scan Ballots screen paused with input tray empty and Save Batch, Continue Scanning, Discard Batch" width="375"><figcaption></figcaption></figure>
+<div><figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-scanning.png" alt="Scan Ballots screen actively scanning a batch with a Pause Scanning button" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxcentralscan-scan-ballots-batch-complete.png" alt="Scan Ballots screen paused with input tray empty and Save Batch, Continue Scanning, Discard Batch" width="375"><figcaption></figcaption></figure></div>
 
 After saving a batch:
 
@@ -115,7 +113,7 @@ To export CVRs for loading into VxAdmin for further adjudication and reporting:
 * [ ] Once the USB drive is ejected, remove it
 * [ ] If using multiple VxCentralScan stations, repeat saving CVRs for each one
 
-<figure><img src="../.gitbook/assets/vxcentralscan-save-cvrs-modal-usb-inserted.png" alt="VxCentralScan Save CVRs dialog with a USB drive inserted and the Save button" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vxcentralscan-save-cvrs-modal-usb-inserted-highlighted.png" alt="VxCentralScan Save CVRs dialog with a USB drive inserted and the Save button highlighted" width="375"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Seal tabulated ballots into a secure container after tabulation and record the seal number as required. Follow state guidelines to ensure proper retention.
