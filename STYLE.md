@@ -120,16 +120,34 @@ then re-import it into GitBook.
   "saved" dialog with `Eject USB`) follows that next step.
 - **UM-409** Checklists have one H2 per phase or device, with checkbox items
   as in procedures.
-- **UM-410** Keep a procedure's steps together, and show its screens after
-  the steps and their result, not one after each step. Break the steps for
-  figures only where the screens would otherwise fill more than two rows.
-- **UM-411** Screens the reader sees one after another (a form and its
-  confirmation, a page and the dialog it opens) share a row, in the order
-  the reader sees them. A screen that ends one flow (the screen a login
-  leaves the reader on) belongs with that flow's row.
+- **UM-410** Keep the steps of one list together: no figure between two
+  steps of the same list. A lead-in sentence ("For each contest with
+  qualified write-in candidates:") starts a new list, and each list has its
+  own figures. Break a list for figures only where its screens would
+  otherwise fill more than two rows.
+- **UM-411** A row of screens is either one path through the interface, each
+  screen being what the reader sees after acting on the one before it (a
+  page and the dialog it opens, a form and its confirmation), in that order;
+  or a set of alternatives (the same step as two roles see it, the results
+  of a choice). A row never mixes a path with alternatives, screens from
+  different lists of steps, or screens from different parts of the
+  application. A screen that ends one flow (the screen a login leaves the
+  reader on) belongs with that flow's row.
 - **UM-412** A step only some readers take (one that applies only to some
   elections) starts its own short procedure, so the result before it is
   shown to every reader.
+- **UM-413** After a list of steps, text and figures follow the order things
+  happen: the screens where the reader acts, then the sentence stating the
+  result (UM-404), then any screen showing the result. Not the result
+  sentence ahead of the screen whose button causes it.
+- **UM-414** Where one screen leads to different results depending on the
+  reader's choice (the type of card to program), show that screen on its
+  own, say which choice gives which result, then show the results. The
+  results can share a row with each other, never with the screen that leads
+  to them.
+- **UM-415** A figure that illustrates a sentence, not a step (a consequence
+  that shows up elsewhere in the application), directly follows that
+  sentence, in its own row.
 
 ## User Interface
 
@@ -227,7 +245,8 @@ then re-import it into GitBook.
 - **UM-905** One width per side-by-side row (a `<div>` of figures).
 - **UM-906** A row holds at most three portrait screenshots or two landscape
   images; split a longer sequence into rows as even as possible (four as two
-  and two).
+  and two). Even out rows only within one path (UM-411), never by moving a
+  screen into a row it doesn't belong to.
 - **UM-907** Screenshots have no caption.
 - **UM-908** Photos have a short sentence-case action caption ("Push the
   release lever"), with no code.
@@ -379,10 +398,18 @@ Advice and reasons, not rules to flag.
   shapes (16:10 on VxAdmin, VxCentralScan and VxPrint, 16:9 on VxScan, 9:16
   on VxMark and VxMarkScan), and a 4:3 or 3:4 photo beside any of them
   renders at a different height.
-- **Steps first, then screens** (UM-410 to UM-412). A figure after every
-  step makes a procedure hard to follow at a glance and a page long. The
-  reader does the steps, then checks the row of screens against what they
-  see.
+- **Steps first, then screens** (UM-410 to UM-415). A figure after every
+  step makes a procedure hard to follow at a glance and a page long, so the
+  steps of a list stay together. After them, text and figures follow the
+  order things happen (UM-413), so the reader can tell which screen causes
+  which result: where they act, what that does, what it looks like.
+- **A row is one path, or one set of alternatives** (UM-411, UM-414). Screens
+  side by side read left to right as cause and effect, unless they are plainly
+  versions of the same thing. A start screen beside one of its three possible
+  results says it leads to that one, and a screen from another part of the
+  application beside a form looks like the form's next page. Prose between
+  figures is often what explains how they relate, so don't remove it to fill a
+  row.
 - **Highlights on primary buttons** (UM-804). This guide used to skip the
   highlight on a dialog's one primary button, as obvious. The highlight
   still helps: it ties the screenshot to the step that names the button.
