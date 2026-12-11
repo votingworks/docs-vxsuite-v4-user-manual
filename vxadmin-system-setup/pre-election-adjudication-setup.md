@@ -13,8 +13,6 @@ If only qualified (also known as "certified") write-ins are allowed in your juri
 * [ ] Select `Adjudication` from the side menu
 * [ ] Select `Add Candidates`
 
-<figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-add-candidates-highlighted.png" alt="VxAdmin Adjudication screen before CVRs are loaded with the Add Candidates button highlighted." width="375"><figcaption></figcaption></figure>
-
 For each contest with qualified write-in candidates:
 
 * [ ] Select `Add Candidate`
@@ -22,13 +20,11 @@ For each contest with qualified write-in candidates:
 * [ ] Repeat for each qualified write-in candidate in the contest
 * [ ] Select `Save`
 
-<figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-add-candidate-highlighted.png" alt="VxAdmin Qualified Write-In Candidates screen for the Mayor contest with no candidates and Add Candidate highlighted." width="375"><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-save-highlighted.png" alt="VxAdmin Qualified Write-In Candidates screen with three candidate names entered and the Save button highlighted." width="375"><figcaption></figcaption></figure>
-
 The added candidates are the only options for write-in adjudication. If no candidates are added for a contest, write-ins for that contest can only be adjudicated as invalid.
 
-<figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-adjudication-dropdown.png" alt="Write-in dropdown open listing Invalid and the qualified write-in candidates" width="375"><figcaption></figcaption></figure>
+<div><figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-add-candidates-highlighted.png" alt="VxAdmin Adjudication screen before CVRs are loaded with the Add Candidates button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-add-candidate-highlighted.png" alt="VxAdmin Qualified Write-In Candidates screen for the Mayor contest with no candidates and Add Candidate highlighted." width="375"><figcaption></figcaption></figure></div>
+
+<div><figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-save-highlighted.png" alt="VxAdmin Qualified Write-In Candidates screen with three candidate names entered and the Save button highlighted." width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxadmin-qualified-write-in-adjudication-dropdown.png" alt="Write-in dropdown open listing Invalid and the qualified write-in candidates" width="375"><figcaption></figcaption></figure></div>
 
 ## Multi-Station Adjudication
 
@@ -59,7 +55,7 @@ You must choose one VxAdmin to act as the "host VxAdmin." The host VxAdmin is wh
 * [ ] Select `Settings` from the side menu
 * [ ] Select `Switch to Adjudication Station Mode`
 
-VxAdmin prompts you to reboot the computer. If you don't see the option to `Switch to Adjudication Station Mode`, your VxAdmin may not have networking enabled and you should contact VotingWorks.
+After you select `Switch to Adjudication Station Mode`, VxAdmin prompts you to reboot the computer. If you don't see the option to `Switch to Adjudication Station Mode`, your VxAdmin may not have networking enabled and you should contact VotingWorks.
 
 <figure><img src="../.gitbook/assets/vxadmin-sa-settings-switch-to-adjudication-station-highlighted.png" alt="VxAdmin Settings screen with Network Online status and the Switch to Adjudication Station Mode button highlighted." width="375"><figcaption></figcaption></figure>
 
@@ -76,9 +72,11 @@ The adjudication stations can only adjudicate if the host has turned on multi-st
 * [ ] Log in as an election manager at the host VxAdmin
 * [ ] Select `Enable Multi-Station`
 
+The adjudication stations can now adjudicate ballots.
+
 <figure><img src="../.gitbook/assets/vxadmin-adjudication-multi-station-enable-highlighted.png" alt="VxAdmin Adjudication screen with the Enable Multi-Station button highlighted and connected stations listed." width="375"><figcaption></figcaption></figure>
 
-The adjudication stations can now adjudicate ballots. Adjudicators can log in with either an election manager card or a poll worker card. The adjudication process is exactly the same at adjudication stations as it is at the host except that adjudicators are not able to view previous ballots or skip ballots. Refer to the [Adjudication](../election-night-guides/adjudication.md "mention") guide for a walkthrough of the adjudication process.
+Adjudicators can log in with either an election manager card or a poll worker card. The adjudication process is exactly the same at adjudication stations as it is at the host except that adjudicators are not able to view previous ballots or skip ballots. Refer to the [Adjudication](../election-night-guides/adjudication.md "mention") guide for a walkthrough of the adjudication process.
 
 You can monitor the progress of adjudication from the `Adjudication` screen at the host. You can also see the status of each station, e.g., "Locked" or "Adjudicating".
 
