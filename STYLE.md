@@ -120,11 +120,11 @@ then re-import it into GitBook.
   "saved" dialog with `Eject USB`) follows that next step.
 - **UM-409** Checklists have one H2 per phase or device, with checkbox items
   as in procedures.
-- **UM-410** Keep the steps of one list together: no figure between two
-  steps of the same list. A lead-in sentence ("For each contest with
-  qualified write-in candidates:") starts a new list, and each list has its
-  own figures. Break a list for figures only where its screens would
-  otherwise fill more than two rows.
+- **UM-410** Keep the steps of one list together, with the list's figures
+  after its last step. A lead-in sentence ("For each contest with qualified
+  write-in candidates:") starts a new list, and each list has its own
+  figures. Exception: where a list's screens would fill more than two rows,
+  break the list so that no run of figures is longer than two rows.
 - **UM-411** A row of screens is either one path through the interface, each
   screen being what the reader sees after acting on the one before it (a
   page and the dialog it opens, a form and its confirmation), in that order;
