@@ -32,7 +32,7 @@ description: >-
 * [ ] Insert the poll worker card
 * [ ] Select `Open Polls`
 
-The polls opened report prints. This is your zero report.
+After you select `Open Polls`, VxScan prints the polls opened report. This is your zero report.
 
 * [ ] Tear to remove the report
 * [ ] Verify precinct name, election date, and totals are zero
@@ -41,7 +41,7 @@ The polls opened report prints. This is your zero report.
 * [ ] Insert the poll worker card
 * [ ] Select `Close Polls`
 
-The polls closed report prints.
+After you select `Close Polls`, VxScan prints the polls closed report.
 
 * [ ] Tear to remove the report
 * [ ] Verify results match expected test ballot results

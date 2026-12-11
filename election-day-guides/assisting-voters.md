@@ -93,7 +93,7 @@ If a jurisdiction provides language options to voters, a voter may select a lang
 * [ ] Select the language of their choice
 * [ ] Select `Done`
 
-<div><figure><img src="../.gitbook/assets/vxscan-language-button.png" alt="VxScan Insert Your Ballot screen with the English language button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-language-settings.png" alt="VxScan Select Your Ballot Language screen with English selected and a Done button" width="375"><figcaption></figcaption></figure></div>
+<div><figure><img src="../.gitbook/assets/vxscan-language-button.png" alt="VxScan Insert Your Ballot screen with the English language button highlighted" width="375"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxscan-language-settings-highlighted.png" alt="VxScan Select Your Ballot Language screen with English selected and the Done button highlighted" width="375"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
 All selections above are made for a specific voting session and reset with the next voter.
