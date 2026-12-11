@@ -52,9 +52,9 @@ To remove the election configuration and all election data from VxMarkScan:
 * [ ] Select `Unconfigure Machine`
 * [ ] Confirm by selecting `Delete All Election Data`
 
-<div><figure><img src="../.gitbook/assets/vxmarkscan-em-menu-unconfigure-highlighted.png" alt="VxMarkScan election manager menu with the Unconfigure Machine button highlighted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-unconfigure-modal.png" alt="VxMarkScan election manager menu with the Unconfigure Machine confirmation dialog and Delete All Election Data button." width="188"><figcaption></figcaption></figure></div>
-
 You can now configure VxMarkScan with a different election package.
+
+<div><figure><img src="../.gitbook/assets/vxmarkscan-em-menu-unconfigure-highlighted.png" alt="VxMarkScan election manager menu with the Unconfigure Machine button highlighted" width="188"><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/vxmarkscan-em-unconfigure-modal-highlighted.png" alt="VxMarkScan election manager menu with the Unconfigure Machine confirmation dialog and the Delete All Election Data button highlighted." width="188"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
 The system administrator card can also be used to unconfigure the machine, which may be useful if the election manager card for a previous election is no longer available.
