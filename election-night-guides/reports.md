@@ -44,6 +44,12 @@ To print or export the report, select `Print Report`, `Export Report PDF`, or `E
 
 <figure><img src="../.gitbook/assets/vxadmin-tally-report-builder-actions-highlighted.png" alt="VxAdmin Tally Report Builder after generating a report with the Print, Export PDF and Export CSV buttons highlighted." width="375"><figcaption></figcaption></figure>
 
+If your election redacts results for contests with few ballots, the report shows those contests as redacted. To create an unredacted report, before you select `Generate Report`:
+
+* [ ] Under "Options", select `Redact results with fewer than 10 ballots` to clear it
+
+<figure><img src="../.gitbook/assets/vxadmin-tally-report-builder-redact-checkbox-highlighted.png" alt="VxAdmin Tally Report Builder with a precinct filter set and the Redact results with fewer than 10 ballots checkbox highlighted." width="375"><figcaption></figcaption></figure>
+
 ## Ballot Count Reports
 
 Ballot count reports show the number of ballots cast. The ballot count report builder enables you to generate custom reports by precinct, district, ballot style, and more. An example of the precinct ballot count report is on the right.
