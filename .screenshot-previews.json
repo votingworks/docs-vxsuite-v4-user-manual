@@ -1,82 +1,82 @@
 {
   "vxadmin-election-definition-audio-loaded-modal": {
-    "sha256": "5aae7f92cd526fef192ce5646d43b40206ef639ed579e56751e4dffe0fc98557",
+    "sha256": "aa8be8f610a2a3cf56ab177d077b3135a16075f20bedaf64894b86a9c955aa22",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-audio-save-highlighted": {
     "sha256": "e03ae8f41baeedf8952b1d1c15104b2a165e381e69523d3b6e16596a44b4b3ca",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-contests": {
     "sha256": "6257246cf6bf41cf4d8d0c6ea43df8dc21c581a5ef0353c4cb3221ada560b4e0",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-districts": {
     "sha256": "01db53928c7f8462566a1a155266a683f9878775887d78bab2498144c0344cc7",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-election-info": {
     "sha256": "3d4dbb311493ba33fe63eb06edbc7d5b5fdc58610d5a1f973c90e5d169ff9ac0",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-finalize-confirm-modal-highlighted": {
     "sha256": "20293307ad65714ca0f81f157c4503f288703746ee1251e9bee4a80b8a372b00",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-finalize-highlighted": {
     "sha256": "e00a23d394d617252821b488572490091c1d34312fbe7cb8d570bc1bc6eb42e5",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-finalized": {
-    "sha256": "2065017e4de38250f6fc80d0c05c23a2b0e382a94ed2cd089ce4e3ebe2392d34",
+    "sha256": "37c2015415a94c079e88e31464d9990c8dbb6c7c8e4fcea328e6628fd3b1792b",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-parties": {
     "sha256": "8a19c4f7535cfb97017d802cd91e8eb8ffa9d0df5ddd334f32f5734a7ae17a1b",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-polling-places": {
     "sha256": "1e4f33046d810a166fc21832a3e4773759d225a888654754409312b207a3b0ff",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-precincts": {
     "sha256": "0559c88e822aa66b20006b08e45ce87b05e7aa0c38ab4fd87c1b6524cc67b825",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-proof-ballots": {
     "sha256": "c58097dfa7007e1973ce617e3b1ff2089607ddca6316b1584668cf604dbca1fd",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-proof-ballots-preview": {
-    "sha256": "34ddf8000ea000b75a48786f420836a865c508b7e883c464fe8918f1cfbd5da5",
+    "sha256": "6ca88457b49626c088cac5b97b3c355711aaeafcd4dba822456b3e267f8a845f",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-translations-loaded-modal": {
-    "sha256": "3810372b6b2cea7c83e0290590559906ae2c010711aa9f73fb439cbbb1c32738",
+    "sha256": "36997f89ad21b4c79546e91bce1369a72da8449cc53f0a3a09a40aaba54a9e4b",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-definition-translations-save-highlighted": {
-    "sha256": "90a1dd1c0923d4745e24b30b57be151bacded15257504cf4c340c0199b9d957e",
+    "sha256": "a21b9c44cc75525a3696b294877ad9264f7d8567d2c2aafdf7bec3eed06eb30c",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   },
   "vxadmin-election-screen-create-new-election-highlighted": {
-    "sha256": "efc27d82e6152ac3792c5a75ac29518b65fbaee03f62dac13969ae3643eaa628",
+    "sha256": "27d01a3f0acc1609ba5bf2f5f3b6b91a7fec210c0e8fe017549628b77284744b",
     "spec": "votingworks/vxsuite-screenshots#186",
-    "spec_sha": "f9612beafd4e4e3a347b17686f20c1c15aab168e"
+    "spec_sha": "9f7c22c59ee029aaa7367ae7f0f72e6dbe8563c2"
   }
 }
