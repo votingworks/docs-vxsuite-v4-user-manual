@@ -4,7 +4,9 @@
 These steps must be completed by a system administrator.
 {% endhint %}
 
-For each election, you configure VxAdmin by loading an election package provided by VotingWorks or downloaded from VxHub. The [full election package specifications](https://app.gitbook.com/s/Z4bC0rbmogHEUUuMLAUa/system-overview/election-package) can be found in the technical data package.
+To configure VxAdmin for an election, load an election package provided by VotingWorks or downloaded from VxHub. The [full election package specifications](https://app.gitbook.com/s/Z4bC0rbmogHEUUuMLAUa/system-overview/election-package) can be found in the technical data package.
+
+{% include "../.gitbook/includes/vxadmin-election-design.md" %}
 
 ## Load the Election Package
 

@@ -6,7 +6,7 @@ description: >-
 
 # Pre-Election Setup Checklist
 
-To prepare for an election, complete these steps after you download or receive the election package from VotingWorks and before logic and accuracy (L&A) testing.
+To prepare for an election, complete these steps before logic and accuracy (L&A) testing.
 
 ## Retain Previous Election Files
 
@@ -43,6 +43,8 @@ To prepare for an election, complete these steps after you download or receive t
 * [ ] Select `Unconfigure Machine`
 
 ## Configure VxAdmin
+
+{% include "../.gitbook/includes/vxadmin-election-design.md" %}
 
 * [ ] Set up VxAdmin
 * [ ] Log in with a system administrator card

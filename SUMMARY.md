@@ -15,6 +15,15 @@
 * [Unlock and Lock](vxadmin-system-setup/unlocking-locking-hardware.md)
 * [VxAdmin Error Messages](vxadmin-system-setup/vxadmin-error-messages.md)
 
+## VxAdmin Election Design
+
+* [Create an Election](vxadmin-election-design/create-an-election.md)
+* [Translate the Election](vxadmin-election-design/translate-the-election.md)
+* [Add Audio](vxadmin-election-design/add-audio.md)
+* [Proof Ballots](vxadmin-election-design/proof-ballots.md)
+* [Finalize the Election](vxadmin-election-design/finalize-the-election.md)
+* [VxAdmin Election Design Error Messages](vxadmin-election-design/vxadmin-election-design-error-messages.md)
+
 ## VxScan
 
 * [Configure VxScan](vxscan/configure-vxscan.md)
